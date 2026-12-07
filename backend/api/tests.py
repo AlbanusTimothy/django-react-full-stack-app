@@ -1,1 +1,1 @@
-from django.text import TestCase
+from django.test import TestCase
